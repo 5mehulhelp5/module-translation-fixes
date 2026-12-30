@@ -39,7 +39,7 @@ pack de langue (pour le français, [`maxcode/language-fr_fr`](https://github.com
 ## Installation
 
 ```bash
-composer require maxcode/module-translation-fixes
+composer require "maxcode/module-translation-fixes:*"
 bin/magento setup:upgrade
 ```
 
